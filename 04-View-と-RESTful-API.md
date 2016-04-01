@@ -133,3 +133,16 @@ api.add_resource(SomeResource, 'resource/<int:id>')
 if __name__ == '__main__':
    app.run()
 ```
+
+以上を Views ディレクトリを作成し、切り出す事で、綺麗な MTV 構造が作成できます。
+
+```
+    application/
+        |- __init__.py
+        |- app/
+            |- __init__.py
+            |- views/
+                |- __init__.py
+                |- user.py
+                |- other_view.py
+```
